@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "name": "RoundDisplay",
+  "target": {
+    "framework": "arduino",
+    "board": "esp32:esp32:esp32s2",
+    "options": {
+      "CDCOnBoot": "cdc",
+      "CPUFreq": "240",
+      "DebugLevel": "none",
+      "DFUOnBoot": "default",
+      "EraseFlash": "none",
+      "FlashFreq": "80",
+      "FlashMode": "qio",
+      "FlashSize": "4M",
+      "JTAGAdapter": "default",
+      "MSCOnBoot": "default",
+      "PartitionScheme": "default",
+      "PSRAM": "disabled",
+      "UploadMode": "default",
+      "UploadSpeed": "921600",
+      "ZigbeeMode": "default"
+    }
+  },
+  "serial": {
+    "baudRate": 115200
+  },
+  "build": {
+    "properties": []
+  },
+  "createdAt": "2026-12-08T10:44:25.286Z",
+  "updatedAt": "2026-12-08T11:51:03.948Z"
+}
